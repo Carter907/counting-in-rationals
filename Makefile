@@ -13,7 +13,7 @@ ASM_DIR = ./build/asm
 CFLAGS = -std=$(VER) -g -Wall -Werror -Wconversion -fanalyzer -fsanitize=address,undefined,leak -fsanitize-trap=undefined
 AFLAGS = -S -masm=intel
 
-LIBS = 
+LIBS = -lm
 
 run: build
 	$(BUILD_DIR)/$(PROG_NAME)
